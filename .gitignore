@@ -1,0 +1,7 @@
+__pycache__/
+*.pkl
+venv/
+.venv/
+node_modules/
+dist/
+.env

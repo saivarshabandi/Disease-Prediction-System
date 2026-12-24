@@ -1,0 +1,25 @@
+{
+  "results": {
+    "logistic_regression": {
+      "accuracy": 0.8689,
+      "f1": 0.8889,
+      "roc_auc": 0.9527
+    },
+    "random_forest": {
+      "accuracy": 0.918,
+      "f1": 0.9296,
+      "roc_auc": 0.9912
+    },
+    "svm": {
+      "accuracy": 0.8689,
+      "f1": 0.8889,
+      "roc_auc": 0.9264
+    },
+    "gradient_boosting": {
+      "accuracy": 0.9508,
+      "f1": 0.9577,
+      "roc_auc": 0.9923
+    }
+  },
+  "best_model": "gradient_boosting"
+}
